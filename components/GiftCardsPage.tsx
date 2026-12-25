@@ -36,7 +36,7 @@ export default function GiftCardsPage() {
       <PageHero
         image="/luxury-scenic-sunset-cruise/sunset-cruise-6.jpeg"
         imageAlt="Boattime superyacht cruising at sunset on the Gold Coast"
-        eyebrow="Christmas gift cards"
+        eyebrow="Gift cards"
         title={
           <>
             Give them a day <em>on the water</em>
@@ -71,8 +71,8 @@ export default function GiftCardsPage() {
           </a>
           <a href="#choose">
             <Image
-              src="/gift-cards/christmas-gift-card.jpg"
-              alt="Boattime Christmas gift card: Sunset Cruise from $79, Whale Watching from $69. No wrapping, no shipping"
+              src="/gift-cards/gift-card.jpg"
+              alt="Boattime gift card: Sunset Cruise from $79, Whale Watching from $69. No wrapping, no shipping"
               width={1080}
               height={1350}
               sizes="(max-width: 760px) 50vw, 380px"
